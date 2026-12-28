@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sky">#A6D6A0</color>
+    <style name="Game" parent="@android:style/Theme.Material.Light.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/sky</item>
+        <item name="android:colorPrimary">#1C3A2B</item>
+        <item name="android:colorPrimaryDark">#1C3A2B</item>
+        <item name="android:colorAccent">#16877A</item>
+    </style>
+</resources>

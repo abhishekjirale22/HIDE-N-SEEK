@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HIDE N SEEK</title>
+<meta name="description" content="HIDE N SEEK is a free 3D hide and seek game for ten players. One finder, nine hiders, five big maps. Play in the browser or on Android.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="HIDE N SEEK"><meta property="og:description" content="One finder. Nine hiders. One minute to vanish."><meta property="og:image" content="site-hero.jpg">
+<link rel="stylesheet" href="font.css">
+<style>
+:root{--ink:#1c3a2b;--teal:#16877a;--go:#ff8a1f;--go2:#cf5f00;--find:#e0362c;--sun:#ffc42b;--leaf:#8ccb5e}
+*{box-sizing:border-box;min-width:0}body{margin:0;color:var(--ink);background:#fff;font:400 18px/1.5 "Fredoka","Trebuchet MS",sans-serif}h1,h2,h3,p{margin:0}img{display:block;width:100%;object-fit:cover}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}h2{font-size:clamp(34px,6vw,54px);font-weight:700;line-height:1.02;text-wrap:balance}h3{font-size:27px;font-weight:700;line-height:1.1}
+a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:62px;padding:8px 30px 13px;border-radius:20px;background:var(--go);box-shadow:inset 0 -6px 0 var(--go2);color:#2b1500;font-weight:700;font-size:24px;text-decoration:none}a.btn.b{background:#fff;color:var(--ink);box-shadow:inset 0 -6px 0 #cddbb9}a.btn:active{transform:translateY(3px)}a:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+.hero{min-height:min(92svh,820px);display:flex;align-items:center;background:#a6d6a0 url(site-hero.jpg) 72% 50%/cover}.logo{font-weight:700;line-height:.8;font-size:clamp(84px,14vw,180px);color:#fff;text-shadow:0 .035em 0 #cfe6b0,0 .07em 0 #7fb35a,0 .1em 0 #3f7a3a,0 .14em .1em rgba(24,48,36,.4)}.logo span{display:block}.logo span+span{color:#ff9a2e;text-shadow:0 .035em 0 #f07c10,0 .07em 0 #c65c00,0 .1em 0 #8f4100,0 .14em .1em rgba(24,48,36,.4)}.logo small{font-size:.5em;margin-right:.12em;color:#ffd34d;text-shadow:0 .05em 0 #c99200}
+.hero p{font-weight:600;font-size:clamp(20px,2.6vw,27px);line-height:1.25;max-width:18em;margin:36px 0 22px;color:#fff;text-shadow:0 2px 0 rgba(24,48,36,.6),0 0 16px rgba(24,48,36,.6)}.go{display:flex;flex-wrap:wrap;gap:12px}
+.time{display:grid;grid-template-columns:1fr 3fr}.time>div{padding:58px max(20px,calc((100vw - 1180px)/2)) 58px 32px}.time>div:first-child{background:var(--sun);padding:58px 24px 58px max(20px,calc((100vw - 1180px)/2))}.time>div:last-child{background:var(--find);color:#fff}.time b{display:block;font-size:clamp(64px,10vw,128px);font-weight:700;line-height:.9;margin-bottom:12px}.time p{max-width:30em;margin-top:6px}
+.shots{display:grid;grid-template-columns:1fr 1fr 1fr}.shots img{aspect-ratio:4/3}
+.modes{padding:80px 0;background:var(--teal);color:#fff}.modes .g{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:30px}.modes p{margin-top:8px;max-width:30em}
+.maps{padding:80px 0 70px}.maps .g{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-top:28px}.maps figure{margin:0;position:relative}.maps figure:first-child{grid-row:span 2}.maps img{height:100%;min-height:200px;border-radius:20px}.maps figcaption{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:11px;padding:3px 13px;font-weight:600}
+.end{background:var(--leaf);padding:70px 0}.end .w{display:flex;flex-wrap:wrap;gap:26px 60px;align-items:center;justify-content:space-between}.end p{max-width:30em;margin-top:8px}footer{background:var(--leaf);padding:0 0 36px;font-size:16px}
+@media(max-width:760px){.hero{padding:34px 0 26px;background:#a6d6a0 url(site-hero-m.jpg) 50% 50%/cover;min-height:92svh;align-items:stretch}.hero .w{display:flex;flex-direction:column}.hero .logo{font-size:23vw}.hero p{margin:auto 0 16px}.time,.modes .g{grid-template-columns:1fr}.time>div,.time>div:first-child{padding:38px 20px}.shots{grid-template-columns:1fr}.maps .g{grid-template-columns:1fr}.modes,.maps,.end{padding:54px 0}a.btn{width:100%}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w"><h1 class="logo" aria-label="HIDE N SEEK"><span>HIDE</span><span><small>N</small>SEEK</span></h1><p>One finder. Nine hiders. One minute to vanish.</p><div class="go"><a class="btn" href="play.html">Play now</a><a class="btn b" href="hide-n-seek.apk" download>Get the Android app</a></div></div></header>
+<main>
+<section class="time"><div><b>1:00</b><h3>Hide</h3><p>The finder waits in a locked room and cannot see out.</p></div><div><b>3:00</b><h3>Find</h3><p>The gate opens. Get close to a hider and the CATCH button appears. The finder sees Cold, Warm or Hot, and hiders hear a heartbeat when the finder is near.</p></div></section>
+<section class="shots"><img src="site-room.jpg" alt="The finder waiting behind the closed gate"><img src="site-hide.jpg" alt="A hider crouching in a bush"><img src="site-catch.jpg" alt="The finder catching a hider"></section>
+<section class="modes"><div class="w"><h2>Two modes, picked at random</h2><div class="g"><div><h3>Join the finders</h3><p>Get caught and you switch sides. While you hide, you cannot see where the others go, so nobody knows every hiding place.</p></div><div><h3>Caught and out</h3><p>Get caught and you are out. Watch the rest of the match through the other players.</p></div></div></div></section>
+<section class="maps"><div class="w"><h2>Five big maps full of hiding places</h2><div class="g"><figure><img src="map-village.jpg" alt="" loading="lazy"><figcaption>Sunny Village</figcaption></figure><figure><img src="map-jungle.jpg" alt="" loading="lazy"><figcaption>Jungle Temple</figcaption></figure><figure><img src="map-mansion.jpg" alt="" loading="lazy"><figcaption>Grand Mansion</figcaption></figure><figure><img src="map-harbour.jpg" alt="" loading="lazy"><figcaption>Old Harbour</figcaption></figure><figure><img src="map-desert.jpg" alt="" loading="lazy"><figcaption>Desert Fort</figcaption></figure></div></div></section>
+<section class="end"><div class="w"><div><h2>Bring your friends</h2><p>Add friends, form a party for a public match, or open a private room with a code. Your coins, items and level are saved on your device.</p></div><div class="go"><a class="btn" href="play.html">Play now</a><a class="btn b" href="hide-n-seek.apk" download>Get the Android app</a></div></div></section>
+</main>
+<footer><div class="w">Android 7 or newer. Your phone may ask you to allow installs from your browser.</div></footer>
+</body>
+</html>
